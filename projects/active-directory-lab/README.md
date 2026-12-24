@@ -28,7 +28,17 @@ Both VMs use static IPs, and the domain controller is backed up nightly.
 | Client couldn't find the domain | DC hadn't registered its own DNS A record | Ran `ipconfig /registerdns` on the DC, then confirmed the record |
 
 ## Evidence
-<!-- ![Caption](images/file-name.png) -->
+**1. The client finds the domain controller through DNS and reaches it over LDAP**
+
+![DNS lookup and port 389 test succeeding from the client](images/dns-check.png)
+
+**2. The trust between the client and the domain is healthy**
+
+![Test-ComputerSecureChannel returning True](images/secure-channel.png)
+
+**3. The client appears in Active Directory**
+
+![Windows 11 client listed in Active Directory Users and Computers](images/aduc-computer.png)
 
 ## Build log
 - **2026-12-20:** Joined the Windows 11 client to the domain. The join
