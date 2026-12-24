@@ -1,16 +1,17 @@
-## Hi there 👋
+# Blake Hathaway
 
-<!--
-**Blakehath/Blakehath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm building toward a career in IT and security by running a
+self-hosted lab and documenting what I build, break, and fix.
 
-Here are some ideas to get you started:
+**Certifications:** CompTIA A+ (Core 1 passed, Core 2 in progress)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Working with:** Proxmox, Windows Server, Active Directory,
+Docker, Linux, DNS, Git
+
+## Projects
+
+| Project | Status |
+|---|---|
+| [Active Directory lab](projects/active-directory-lab/README.md) | In progress |
+| Self-hosted infrastructure | Built, write-up coming |
+| Isolated Kali attack box | Built, write-up coming |
